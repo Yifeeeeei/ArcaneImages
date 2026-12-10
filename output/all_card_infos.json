@@ -777,7 +777,8 @@
     "description": "诱发:双方玩家每使用2个法术,该玩家必须移除自己场上1点负载.诱发:如果此卡失去所有负载,摧毁此卡",
     "quote": "这还算是原来的那个古树之心吗?",
     "elements_cost": {
-      "地": 5
+      "地": 4,
+      "无": 1
     },
     "elements_gain": {
       "地": 2,
@@ -2545,7 +2546,7 @@
     "power": -1,
     "elements_expense": {},
     "spawns": [
-      "2001101"
+      "2001102"
     ],
     "output_path": "output\\王权纷争\\道具\\光\\2521108.jpg"
   },
@@ -4017,7 +4018,7 @@
     "description": "范围:全场.本回合你每使用过1个水纹法术,此卡获得+3\\威",
     "quote": "",
     "elements_cost": {
-      "水": 6
+      "水": 5
     },
     "elements_gain": {},
     "version_number": "1",
@@ -5816,7 +5817,7 @@
     "power": -1,
     "elements_expense": {},
     "spawns": [
-      "2001101"
+      "2001102"
     ],
     "output_path": "output\\王权纷争\\道具\\气\\2321107.jpg"
   },
@@ -7600,7 +7601,7 @@
     "name": "劫掠之潮",
     "category": "水",
     "tag": "法术-驱动",
-    "description": "范围:前排.命中:你的场上每有1个名字带有掠夺者的伙伴,随机弃置敌方1张手牌并且你抽1张牌",
+    "description": "范围:前排.命中:你的场上每有1个名字带有掠夺者的伙伴,随机弃置敌方1张手牌,然后对目标额外造成手牌不足的数量伤害",
     "quote": "",
     "elements_cost": {
       "暗": 1,
@@ -7849,28 +7850,6 @@
       "3501001"
     ],
     "output_path": "output\\基础包\\人物\\光\\4511003.jpg"
-  },
-  {
-    "number": "3001101",
-    "type": "技能",
-    "name": "入局",
-    "category": "无",
-    "tag": "衍生-咒术-驱动",
-    "description": "速攻.为任意玩家召唤1个弃子(由你决定位置)",
-    "quote": "棋至困局,破者得道,乱者失机",
-    "elements_cost": {},
-    "elements_gain": {},
-    "version_number": "1",
-    "version_name": "王权纷争",
-    "attack": -1,
-    "life": -1,
-    "duration": -1,
-    "power": -1,
-    "elements_expense": {
-      "无": 1
-    },
-    "spawns": [],
-    "output_path": "output\\王权纷争\\技能\\无\\3001101.jpg"
   },
   {
     "number": "3011101",
@@ -9316,7 +9295,7 @@
     "power": -1,
     "elements_expense": {},
     "spawns": [
-      "2001101"
+      "2001102"
     ],
     "output_path": "output\\王权纷争\\伙伴\\气\\1321112.jpg"
   },
@@ -9342,7 +9321,7 @@
     "power": -1,
     "elements_expense": {},
     "spawns": [
-      "2001101"
+      "2001102"
     ],
     "output_path": "output\\王权纷争\\伙伴\\气\\1321113.jpg"
   },
@@ -10878,41 +10857,21 @@
     "output_path": "output\\禁忌之仪\\伙伴\\无\\1021403.jpg"
   },
   {
-    "number": "1001101",
-    "type": "伙伴",
-    "name": "弃子",
-    "category": "无",
-    "tag": "衍生-造物",
-    "description": "遗言:对周围单位造成1点伤害,如果有单位因此死亡,在该位置召唤1个弃子",
-    "quote": "弃子非懦,舍得非怯",
-    "elements_cost": {},
-    "elements_gain": {},
-    "version_number": "1",
-    "version_name": "王权纷争",
-    "attack": -1,
-    "life": 1,
-    "duration": -1,
-    "power": -1,
-    "elements_expense": {},
-    "spawns": [],
-    "output_path": "output\\王权纷争\\伙伴\\无\\1001101.jpg"
-  },
-  {
     "number": "1011101",
     "type": "伙伴",
     "name": "收藏家 珊瑚 芬洛",
     "category": "无",
     "tag": "传奇-人类",
-    "description": "诱发回合技:每当你使用或装备1个道具牌,获得1\\无.遗言:从卡组中选择1张道具牌放在你的卡组顶",
+    "description": "诱发回合技:每当你使用或装备1个道具牌,获得1\\无.遗言:双方玩家各自从卡组中选择1张道具牌放在卡组顶",
     "quote": "\"没错啊,小岛上全是我的收藏品,不过这些东西加一起都比不上我的宝贝女儿\"",
     "elements_cost": {
-      "无": 1
+      "无": 2
     },
     "elements_gain": {},
     "version_number": "1",
     "version_name": "王权纷争",
     "attack": -1,
-    "life": 1,
+    "life": 2,
     "duration": -1,
     "power": -1,
     "elements_expense": {},
@@ -10925,45 +10884,50 @@
     "name": "\"指挥家\" 洛斯",
     "category": "无",
     "tag": "传奇-人类",
-    "description": "引魔.光环:双方法术只能被同种类型的法术防御(强化不受影响).",
+    "description": "诱发:每当场上有7张卡牌被消耗,可以为你装备一件落幕提琴.主动:消耗此卡才能发动,重置你的所有落幕提琴.",
     "quote": "在曾经辉煌的大厅,一人继续排练着无人能听到的乐章",
     "elements_cost": {
-      "无": 3
+      "无": 7
     },
-    "elements_gain": {},
+    "elements_gain": {
+      "无": 2
+    },
     "version_number": "1",
     "version_name": "王权纷争",
     "attack": -1,
-    "life": 2,
+    "life": 3,
     "duration": -1,
     "power": -1,
     "elements_expense": {},
-    "spawns": [],
+    "spawns": [
+      "2001101"
+    ],
     "output_path": "output\\王权纷争\\伙伴\\无\\1011102.jpg"
   },
   {
     "number": "1011103",
     "type": "伙伴",
-    "name": "\"弈者\"",
+    "name": "\"断指\" ",
     "category": "无",
-    "tag": "传奇-人类",
-    "description": "引魔.绑定技能:入局.主动绝技:对场上所有弃子造成1点伤害",
-    "quote": "世事如棋,步步谋局;权争似弈,胜负难明",
+    "tag": "传奇-巫师",
+    "description": "引魔.入场:本局游戏你不能再使用法术防御.光环:你的法术获得+1\\威+1\\攻",
+    "quote": "你说这是离经叛道,我看这是绝处逢生",
     "elements_cost": {
-      "无": 3
+      "无": 2,
+      "暗": 1
     },
-    "elements_gain": {},
+    "elements_gain": {
+      "光": 1,
+      "无": 1
+    },
     "version_number": "1",
     "version_name": "王权纷争",
     "attack": -1,
-    "life": 2,
+    "life": 3,
     "duration": -1,
     "power": -1,
     "elements_expense": {},
-    "spawns": [
-      "1001101",
-      "3001101"
-    ],
+    "spawns": [],
     "output_path": "output\\王权纷争\\伙伴\\无\\1011103.jpg"
   },
   {
@@ -11748,7 +11712,7 @@
     "power": -1,
     "elements_expense": {},
     "spawns": [
-      "2001101"
+      "2001102"
     ],
     "output_path": "output\\王权纷争\\伙伴\\无\\1021115.jpg"
   },
@@ -15271,7 +15235,7 @@
     "name": "心莲镜魔师",
     "category": "水",
     "tag": "巫师",
-    "description": "引魔.回合技:在你使用1个创造种类的技能后,可以翻取1张水纹属性道具牌,如果是反制卡牌可以立刻盖放在场上并且入场费用变为0",
+    "description": "引魔.诱发回合技:在你使用1个创造种类的技能后,释放一次水占术的效果(查看牌堆顶4张牌并检索其中1张水纹卡牌,其余按任意顺序置于牌堆顶或牌堆底)",
     "quote": "",
     "elements_cost": {
       "水": 5
@@ -15578,7 +15542,7 @@
     "name": "凛冬城御魔师",
     "category": "水",
     "tag": "巫师",
-    "description": "祈咒:使你已学习的所有技能下一次使用花费-1\\水",
+    "description": "引魔.祈咒:使你已学习的所有技能下一次使用花费-1\\水",
     "quote": "",
     "elements_cost": {
       "水": 7
@@ -16012,11 +15976,11 @@
     "name": "时岁轮转",
     "category": "地",
     "tag": "传奇-咒术-幻变",
-    "description": "冷却2.异能:双方玩家不能打出、召唤任何卡牌,不能学习、使用任何法术,不能使用卡牌攻击.此卡的学习和使用花费必须严格为地脉和奥术元素",
+    "description": "冷却3.异能:双方玩家不能打出、召唤任何卡牌,不能学习、使用任何法术.此卡的学习和使用花费必须严格为地脉和奥术元素",
     "quote": "\"你看起来,还和我记忆中一样\"",
     "elements_cost": {
-      "地": 1,
-      "无": 1
+      "地": 2,
+      "无": 2
     },
     "elements_gain": {},
     "version_number": "1",
@@ -16038,21 +16002,21 @@
     "name": "蔽天阵 血沙",
     "category": "地",
     "tag": "传奇-法术-创造",
-    "description": "冷却1.范围:全场.主动回合技:双方各自选择支付自己场上单位的最多3点负载或生命值(由你先进行),在此卡上放置差值数量的标记物.每一点标记物此卡获得+3\\威和+1\\攻",
+    "description": "冷却1.范围:全场.诱发:双方回合开始时,必须支付各自场上的1点负载或\\血.诱发:每当有卡牌因效果失去1点负载或\\血,此卡获得+1\\威",
     "quote": "遮沙蔽风了",
     "elements_cost": {
-      "地": 5,
+      "地": 4,
       "暗": 2
     },
     "elements_gain": {},
     "version_number": "1",
     "version_name": "王权纷争",
-    "attack": 0,
+    "attack": 1,
     "life": -1,
     "duration": -1,
     "power": 1,
     "elements_expense": {
-      "地": 4,
+      "地": 3,
       "暗": 1
     },
     "spawns": [],
@@ -16258,7 +16222,7 @@
     "name": "苍老之触",
     "category": "地",
     "tag": "法术-幻变",
-    "description": "命中:如果目标为伙伴,使其失去所有负载",
+    "description": "命中:使目标失去所有负载",
     "quote": "",
     "elements_cost": {
       "地": 3,
@@ -18866,7 +18830,7 @@
     "power": -1,
     "elements_expense": {},
     "spawns": [
-      "2001101"
+      "2001102"
     ],
     "output_path": "output\\王权纷争\\伙伴\\光\\1521110.jpg"
   },
@@ -18893,7 +18857,7 @@
     "power": -1,
     "elements_expense": {},
     "spawns": [
-      "2001101"
+      "2001102"
     ],
     "output_path": "output\\王权纷争\\伙伴\\光\\1521111.jpg"
   },
@@ -18910,18 +18874,17 @@
       "气": 1
     },
     "elements_gain": {
-      "光": 1,
-      "气": 1
+      "光": 2
     },
     "version_number": "1",
     "version_name": "王权纷争",
     "attack": -1,
-    "life": 2,
+    "life": 3,
     "duration": -1,
     "power": -1,
     "elements_expense": {},
     "spawns": [
-      "2001101"
+      "2001102"
     ],
     "output_path": "output\\王权纷争\\伙伴\\光\\1521112.jpg"
   },
@@ -21881,25 +21844,26 @@
   {
     "number": "1011201",
     "type": "伙伴",
-    "name": "\"断指\" ",
+    "name": "\"弈者\"",
     "category": "无",
-    "tag": "传奇-巫师",
-    "description": "引魔.祈咒:对所有单位造成1点伤害,如果没有单位因此死亡则下一次伤害+1.",
-    "quote": "你说这是离经叛道,我看这是绝处逢生",
+    "tag": "传奇-人类",
+    "description": "引魔.绑定技能:入局.主动绝技:对场上所有弃子造成1点伤害",
+    "quote": "世事如棋,步步谋局;权争似弈,胜负难明",
     "elements_cost": {
-      "光": 1,
-      "无": 6,
-      "暗": 1
+      "无": 3
     },
     "elements_gain": {},
     "version_number": "1",
     "version_name": "百家争鸣",
     "attack": -1,
-    "life": 3,
+    "life": 2,
     "duration": -1,
     "power": -1,
     "elements_expense": {},
-    "spawns": [],
+    "spawns": [
+      "1001201",
+      "3001201"
+    ],
     "output_path": "output\\百家争鸣\\伙伴\\无\\1011201.jpg"
   },
   {
@@ -23180,7 +23144,7 @@
     "power": -1,
     "elements_expense": {},
     "spawns": [
-      "2001101"
+      "2001102"
     ],
     "output_path": "output\\百家争鸣\\伙伴\\光\\1521214.jpg"
   },
@@ -25272,18 +25236,16 @@
   {
     "number": "2001101",
     "type": "道具",
-    "name": "九霄印记",
+    "name": "落幕提琴",
     "category": "无",
-    "tag": "衍生-消耗品",
-    "description": "当你丢弃本卡时,对你的人物造成2点伤害",
-    "quote": "\"是的,我们是自愿退出原则\"",
-    "elements_cost": {
-      "无": 2
-    },
+    "tag": "衍生-装备",
+    "description": "此卡攻击时需额外支付1\\无",
+    "quote": "\"乐曲终会完结,你总要走出这里\"",
+    "elements_cost": {},
     "elements_gain": {},
     "version_number": "1",
     "version_name": "王权纷争",
-    "attack": -1,
+    "attack": 1,
     "life": -1,
     "duration": -1,
     "power": -1,
@@ -25677,7 +25639,7 @@
     "name": "奥能炸弹",
     "category": "无",
     "tag": "消耗品",
-    "description": "对法力范围内的1个单位造成2点伤害",
+    "description": "对敌方前排的1个单位造成2点伤害",
     "quote": "",
     "elements_cost": {
       "无": 3
@@ -27644,16 +27606,16 @@
     "name": "\"流放者\" 索拓尔",
     "category": "火",
     "tag": "传奇-巫师",
-    "description": "光环:你的火焰法术额外选择与原本目标相邻的所有单位为目标(不能重复).入场:从你的技能池学习焚风并作为此卡的绑定技能,无需入场花费",
+    "description": "入场:从你的技能池学习1个入场花费小于6并且包含\\火和\\气的法术作为此卡的绑定技能,无需入场花费,该法术和被该法术强化的火焰法术会额外选择与原本目标相邻的所有单位为目标(不能重复)",
     "quote": "传说凯尔特草原曾是繁茂的森林,直到索拓尔用漫天的火焰将其焚烧殆尽,尔后万物复苏,草原遂成",
     "elements_cost": {
       "无": 1,
       "气": 2,
-      "火": 4
+      "火": 5
     },
     "elements_gain": {
       "气": 1,
-      "火": 2
+      "火": 1
     },
     "version_number": "1",
     "version_name": "王权纷争",
@@ -27887,19 +27849,19 @@
     "name": "神火兽骑手",
     "category": "火",
     "tag": "人类",
-    "description": "主动绝技:消耗1个友方其他火焰伙伴才能发动,下一次你的火焰法术\\威上升其入场花费元素的数值",
+    "description": "入场:直到下个回合结束,你的所有火焰法术获得+2\\威或+1\\攻",
     "quote": "",
     "elements_cost": {
-      "火": 5
+      "火": 3
     },
     "elements_gain": {
       "气": 1,
-      "火": 2
+      "火": 1
     },
     "version_number": "1",
     "version_name": "王权纷争",
     "attack": -1,
-    "life": 3,
+    "life": 2,
     "duration": -1,
     "power": -1,
     "elements_expense": {},
@@ -28008,18 +27970,21 @@
     "name": "军团将星",
     "category": "火",
     "tag": "人类",
-    "description": "引魔.祈咒:直到下个回合结束,你的所有火焰法术获得+2\\威或+1\\攻",
+    "description": "主动回合技:消耗1个友方其他火焰伙伴才能发动,下一次你的火焰法术\\威上升其入场花费元素的数值",
     "quote": "",
     "elements_cost": {
       "地": 1,
       "气": 1,
+      "火": 5
+    },
+    "elements_gain": {
+      "无": 1,
       "火": 2
     },
-    "elements_gain": {},
     "version_number": "1",
     "version_name": "王权纷争",
-    "attack": -1,
-    "life": 3,
+    "attack": 2,
+    "life": 4,
     "duration": -1,
     "power": -1,
     "elements_expense": {},
@@ -31613,36 +31578,12 @@
     "output_path": "output\\王权纷争\\人物\\地\\4411102.jpg"
   },
   {
-    "number": "2021117",
-    "type": "道具",
-    "name": "落幕提琴",
-    "category": "无",
-    "tag": "装备-神器",
-    "description": "主动回合技:选择自己场上1个技能,改变该技能类型(创造、驱动、幻变、聚能、灵媒、神秘)",
-    "quote": "\"乐曲终会完结,你总要走出这里\"",
-    "elements_cost": {
-      "无": 2
-    },
-    "elements_gain": {
-      "无": 1
-    },
-    "version_number": "1",
-    "version_name": "王权纷争",
-    "attack": -1,
-    "life": -1,
-    "duration": -1,
-    "power": -1,
-    "elements_expense": {},
-    "spawns": [],
-    "output_path": "output\\王权纷争\\道具\\无\\2021117.jpg"
-  },
-  {
     "number": "3121111",
     "type": "技能",
     "name": "火墙术",
     "category": "火",
     "tag": "法术-创造",
-    "description": "此卡攻击或防御时,只能用仅防御型火焰法术来强化.此卡攻击或防御成功后,每超过敌方法术4\\威,对敌方所有前排单位造成1点伤害",
+    "description": "此卡攻击或防御时,只能用仅防御型火焰法术来强化.诱发:此卡攻击或防御成功后,每超过敌方法术4\\威,对敌方所有前排单位造成1点伤害",
     "quote": "",
     "elements_cost": {
       "火": 4
@@ -31690,7 +31631,7 @@
     "name": "九霄敕令",
     "category": "光",
     "tag": "咒术-创造",
-    "description": "冷却1.翻开对方卡组顶5张牌,每有1张九霄印记使你获得1\\无并抽1张牌,然后对方重洗卡组",
+    "description": "冷却1.诱发:对方使用法术攻击时才能使用此卡,翻开对方卡组顶5张牌,每有1张九霄印记使你获得1\\无和护盾1,然后对方重洗卡组",
     "quote": "",
     "elements_cost": {
       "光": 1,
@@ -31703,7 +31644,9 @@
     "life": -1,
     "duration": -1,
     "power": -1,
-    "elements_expense": {},
+    "elements_expense": {
+      "光": 1
+    },
     "spawns": [],
     "output_path": "output\\王权纷争\\技能\\光\\3521111.jpg"
   },
@@ -31730,5 +31673,94 @@
     },
     "spawns": [],
     "output_path": "output\\王权纷争\\技能\\暗\\3621111.jpg"
+  },
+  {
+    "number": "3001201",
+    "type": "技能",
+    "name": "入局",
+    "category": "无",
+    "tag": "衍生-咒术-驱动",
+    "description": "速攻.为任意玩家召唤1个弃子(由你决定位置)",
+    "quote": "棋至困局,破者得道,乱者失机",
+    "elements_cost": {},
+    "elements_gain": {},
+    "version_number": "1",
+    "version_name": "百家争鸣",
+    "attack": -1,
+    "life": -1,
+    "duration": -1,
+    "power": -1,
+    "elements_expense": {
+      "无": 1
+    },
+    "spawns": [],
+    "output_path": "output\\百家争鸣\\技能\\无\\3001201.jpg"
+  },
+  {
+    "number": "1001201",
+    "type": "伙伴",
+    "name": "弃子",
+    "category": "无",
+    "tag": "衍生-造物",
+    "description": "遗言:对周围单位造成1点伤害,如果有单位因此死亡,在该位置召唤1个弃子",
+    "quote": "弃子非懦,舍得非怯",
+    "elements_cost": {},
+    "elements_gain": {},
+    "version_number": "1",
+    "version_name": "百家争鸣",
+    "attack": -1,
+    "life": 1,
+    "duration": -1,
+    "power": -1,
+    "elements_expense": {},
+    "spawns": [],
+    "output_path": "output\\百家争鸣\\伙伴\\无\\1001201.jpg"
+  },
+  {
+    "number": "2001102",
+    "type": "道具",
+    "name": "九霄印记",
+    "category": "无",
+    "tag": "衍生-消耗品",
+    "description": "当你丢弃本卡时,对你的人物造成2点伤害",
+    "quote": "\"是的,我们是自愿退出原则\"",
+    "elements_cost": {
+      "无": 2
+    },
+    "elements_gain": {},
+    "version_number": "1",
+    "version_name": "王权纷争",
+    "attack": -1,
+    "life": -1,
+    "duration": -1,
+    "power": -1,
+    "elements_expense": {},
+    "spawns": [],
+    "output_path": "output\\王权纷争\\道具\\无\\2001102.jpg"
+  },
+  {
+    "number": "3321111",
+    "type": "技能",
+    "name": "云霄庆宴",
+    "category": "气",
+    "tag": "咒术-幻变",
+    "description": "双方各自抽1张牌(次序由你选择)",
+    "quote": "",
+    "elements_cost": {
+      "无": 1,
+      "气": 1
+    },
+    "elements_gain": {},
+    "version_number": "1",
+    "version_name": "王权纷争",
+    "attack": -1,
+    "life": -1,
+    "duration": -1,
+    "power": -1,
+    "elements_expense": {
+      "气": 1
+    },
+    "spawns": [],
+    "output_path": "output\\王权纷争\\技能\\气\\3321111.jpg"
   }
 ]
