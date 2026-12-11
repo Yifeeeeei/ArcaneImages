@@ -700,28 +700,6 @@
     "output_path": "output\\基础包\\人物\\无\\4011002.jpg"
   },
   {
-    "number": "4611201",
-    "type": "人物",
-    "name": "灵媒师 梅",
-    "category": "暗",
-    "tag": "",
-    "description": "本局游戏你学习的前两个学习花费大于3的灵媒或神秘技能学习花费减少1点",
-    "quote": "",
-    "elements_cost": {},
-    "elements_gain": {
-      "暗": 4
-    },
-    "version_number": "1",
-    "version_name": "百家争鸣",
-    "attack": -1,
-    "life": 6,
-    "duration": -1,
-    "power": -1,
-    "elements_expense": {},
-    "spawns": [],
-    "output_path": "output\\百家争鸣\\人物\\暗\\4611201.jpg"
-  },
-  {
     "number": "4611202",
     "type": "人物",
     "name": "观者 月曦",
@@ -774,7 +752,7 @@
     "name": "腐朽的古树之心",
     "category": "地",
     "tag": "传奇-装备-神器",
-    "description": "诱发:双方玩家每使用2个法术,该玩家必须移除自己场上1点负载.诱发:如果此卡失去所有负载,摧毁此卡",
+    "description": "诱发:双方玩家每使用3个法术,该玩家必须移除自己场上1点负载.诱发:如果此卡失去所有负载,摧毁此卡",
     "quote": "这还算是原来的那个古树之心吗?",
     "elements_cost": {
       "地": 4,
@@ -1208,28 +1186,6 @@
     "elements_expense": {},
     "spawns": [],
     "output_path": "output\\百家争鸣\\人物\\气\\4311201.jpg"
-  },
-  {
-    "number": "4311202",
-    "type": "人物",
-    "name": "舞女 特拉奇",
-    "category": "气",
-    "tag": "",
-    "description": "主动绝技:花费2\\气才能发动,双方各抽2张牌或者双方从手牌选择弃2张牌",
-    "quote": "",
-    "elements_cost": {},
-    "elements_gain": {
-      "气": 4
-    },
-    "version_number": "1",
-    "version_name": "百家争鸣",
-    "attack": -1,
-    "life": 6,
-    "duration": -1,
-    "power": -1,
-    "elements_expense": {},
-    "spawns": [],
-    "output_path": "output\\百家争鸣\\人物\\气\\4311202.jpg"
   },
   {
     "number": "3201001",
@@ -1672,7 +1628,7 @@
     "name": "厄瑞波斯的魂链",
     "category": "暗",
     "tag": "传奇-装备-神器",
-    "description": "诱发绝技:当敌方透支伙伴来使用法术时,标记那些伙伴和法术.诱发:每当那些标记的伙伴被消耗或透支,使那些标记的法术虚弱1",
+    "description": "入场:标记1个无视范围的敌方伙伴.诱发:每当被标记的伙伴消耗或透支,使所有敌方法术虚弱1",
     "quote": "随着一次次挥舞,他的手臂愈发疲惫",
     "elements_cost": {
       "暗": 2
@@ -4659,7 +4615,7 @@
     "name": "唤灵术 火蛇",
     "category": "火",
     "tag": "法术-创造",
-    "description": "若防御成功对法力范围内1个敌人造成1点伤害",
+    "description": "诱发:若此卡防御成功,对法力范围内1个敌人造成1点伤害",
     "quote": "",
     "elements_cost": {
       "火": 4
@@ -4975,7 +4931,7 @@
     "name": "歃血",
     "category": "暗",
     "tag": "法术-代赎",
-    "description": "诱发:如果此法术对友方单位造成伤害,获得2\\暗并使下一次获得+2\\威和+1\\攻",
+    "description": "诱发:如果此法术对友方单位造成伤害,获得2\\暗并使下一次此法术获得+2\\威和+1\\攻",
     "quote": "",
     "elements_cost": {
       "暗": 2
@@ -5074,7 +5030,7 @@
     "description": "光环:此卡\\威和\\攻+X,X为敌方具有虚弱的法术数量且最多为2",
     "quote": "",
     "elements_cost": {
-      "暗": 2
+      "暗": 3
     },
     "elements_gain": {},
     "version_number": "1",
@@ -6577,7 +6533,7 @@
     "name": "唤灵术 蛟龙",
     "category": "水",
     "tag": "法术-创造",
-    "description": "若防御成功对法力范围内所有敌人造成1点伤害",
+    "description": "诱发:若此卡防御成功,对法力范围内所有敌人造成1点伤害",
     "quote": "",
     "elements_cost": {
       "水": 5
@@ -16002,7 +15958,7 @@
     "name": "蔽天阵 血沙",
     "category": "地",
     "tag": "传奇-法术-创造",
-    "description": "冷却1.范围:全场.诱发:双方回合开始时,必须支付各自场上的1点负载或\\血.诱发:每当有卡牌因效果失去1点负载或\\血,此卡获得+1\\威",
+    "description": "范围:全场.诱发:双方回合开始时,必须支付各自场上的1点负载或\\血.诱发:每当有卡牌因效果失去1点负载或\\血,此卡获得+1\\威",
     "quote": "遮沙蔽风了",
     "elements_cost": {
       "地": 4,
@@ -25617,7 +25573,7 @@
     "name": "注能符文E型",
     "category": "无",
     "tag": "消耗品-符文",
-    "description": "反制:在你使用法术进行防御或强化防御后,将那些法术重置",
+    "description": "反制:在你使用法术进行防御后,将该法术重置且本回合使用花费为0",
     "quote": "",
     "elements_cost": {
       "无": 1
@@ -31631,7 +31587,7 @@
     "name": "九霄敕令",
     "category": "光",
     "tag": "咒术-创造",
-    "description": "冷却1.诱发:对方使用法术攻击时才能使用此卡,翻开对方卡组顶5张牌,每有1张九霄印记使你获得1\\无和护盾1,然后对方重洗卡组",
+    "description": "冷却1.速攻.翻开对方卡组顶5张牌,对方抽取其中所有的九霄印记,你抽取等量的牌,然后对方重洗卡组",
     "quote": "",
     "elements_cost": {
       "光": 1,
@@ -31762,5 +31718,161 @@
     },
     "spawns": [],
     "output_path": "output\\王权纷争\\技能\\气\\3321111.jpg"
+  },
+  {
+    "number": "3421111",
+    "type": "技能",
+    "name": "藤须地宫",
+    "category": "地",
+    "tag": "法术-幻变",
+    "description": "仅防御.光环:当你拥有护盾时此卡+2\\威",
+    "quote": "",
+    "elements_cost": {
+      "地": 2
+    },
+    "elements_gain": {},
+    "version_number": "1",
+    "version_name": "王权纷争",
+    "attack": 0,
+    "life": -1,
+    "duration": -1,
+    "power": 4,
+    "elements_expense": {
+      "地": 2
+    },
+    "spawns": [],
+    "output_path": "output\\王权纷争\\技能\\地\\3421111.jpg"
+  },
+  {
+    "number": "4111103",
+    "type": "人物",
+    "name": "战狂 炎者",
+    "category": "火",
+    "tag": "",
+    "description": "入场:在此卡上放置3个标记物.诱发回合技:当你的火焰法术命中后,支付1\\火并移除1个标记物可以发动,对其中1个目标造成1点伤害",
+    "quote": "",
+    "elements_cost": {},
+    "elements_gain": {
+      "火": 4
+    },
+    "version_number": "1",
+    "version_name": "王权纷争",
+    "attack": -1,
+    "life": 6,
+    "duration": -1,
+    "power": -1,
+    "elements_expense": {},
+    "spawns": [],
+    "output_path": "output\\王权纷争\\人物\\火\\4111103.jpg"
+  },
+  {
+    "number": "4211103",
+    "type": "人物",
+    "name": "引渡者 奥林",
+    "category": "水",
+    "tag": "",
+    "description": "诱发回合技:在你第一次使用某种类的技能后,抽1张牌并使其入场花费-1\\水",
+    "quote": "在镜花海的万千幻想之中,到底哪里才是真实?",
+    "elements_cost": {},
+    "elements_gain": {
+      "水": 4
+    },
+    "version_number": "1",
+    "version_name": "王权纷争",
+    "attack": -1,
+    "life": 6,
+    "duration": -1,
+    "power": -1,
+    "elements_expense": {},
+    "spawns": [],
+    "output_path": "output\\王权纷争\\人物\\水\\4211103.jpg"
+  },
+  {
+    "number": "4311103",
+    "type": "人物",
+    "name": "舞女 特拉奇",
+    "category": "气",
+    "tag": "",
+    "description": "主动绝技:花费2\\气才能发动,双方各抽2张牌或者双方从手牌选择弃2张牌",
+    "quote": "",
+    "elements_cost": {},
+    "elements_gain": {
+      "气": 4
+    },
+    "version_number": "1",
+    "version_name": "王权纷争",
+    "attack": -1,
+    "life": 6,
+    "duration": -1,
+    "power": -1,
+    "elements_expense": {},
+    "spawns": [],
+    "output_path": "output\\王权纷争\\人物\\气\\4311103.jpg"
+  },
+  {
+    "number": "4411103",
+    "type": "人物",
+    "name": "岩壁修士 陇",
+    "category": "地",
+    "tag": "",
+    "description": "精通4:获得负载+1\\地.精通8:获得+2\\攻",
+    "quote": "",
+    "elements_cost": {},
+    "elements_gain": {
+      "地": 4
+    },
+    "version_number": "1",
+    "version_name": "王权纷争",
+    "attack": -1,
+    "life": 6,
+    "duration": -1,
+    "power": -1,
+    "elements_expense": {},
+    "spawns": [],
+    "output_path": "output\\王权纷争\\人物\\地\\4411103.jpg"
+  },
+  {
+    "number": "4511103",
+    "type": "人物",
+    "name": "彩绘师 菲尔德",
+    "category": "光",
+    "tag": "",
+    "description": "主动回合技:支付1\\火1\\水1\\地1\\气才能发动,获得4\\无并抽1张牌",
+    "quote": "",
+    "elements_cost": {},
+    "elements_gain": {
+      "光": 4
+    },
+    "version_number": "1",
+    "version_name": "王权纷争",
+    "attack": -1,
+    "life": 6,
+    "duration": -1,
+    "power": -1,
+    "elements_expense": {},
+    "spawns": [],
+    "output_path": "output\\王权纷争\\人物\\光\\4511103.jpg"
+  },
+  {
+    "number": "4611103",
+    "type": "人物",
+    "name": "灵媒师 梅",
+    "category": "暗",
+    "tag": "",
+    "description": "本局游戏你学习的前两个学习花费大于3的灵媒或神秘技能学习花费减少1点",
+    "quote": "",
+    "elements_cost": {},
+    "elements_gain": {
+      "暗": 4
+    },
+    "version_number": "1",
+    "version_name": "王权纷争",
+    "attack": -1,
+    "life": 6,
+    "duration": -1,
+    "power": -1,
+    "elements_expense": {},
+    "spawns": [],
+    "output_path": "output\\王权纷争\\人物\\暗\\4611103.jpg"
   }
 ]
