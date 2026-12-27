@@ -2080,7 +2080,7 @@
     "name": "救赎者 伊芙 秋枫",
     "category": "光",
     "tag": "",
-    "description": "主动绝技:敌方场上单位数量比我方多时才能发动,选择1个受伤的友方伙伴,花费X\\光使该伙伴获得+X\\血和负载+X\\光,X为你场上受伤单位数量",
+    "description": "入场:将你技能池的恩典移出游戏,替换为救赎之光",
     "quote": "只要你探寻,必得指引;只要你祈求,必得救赎",
     "elements_cost": {},
     "elements_gain": {
@@ -2093,7 +2093,9 @@
     "duration": -1,
     "power": -1,
     "elements_expense": {},
-    "spawns": [],
+    "spawns": [
+      "3501102"
+    ],
     "output_path": "output\\王权纷争\\人物\\光\\4511102.jpg"
   },
   {
@@ -7210,6 +7212,30 @@
     },
     "spawns": [],
     "output_path": "output\\王权纷争\\技能\\光\\3501101.jpg"
+  },
+  {
+    "number": "3501102",
+    "type": "技能",
+    "name": "救赎之光",
+    "category": "光",
+    "tag": "衍生-咒术-神秘",
+    "description": "冷却1.使1个友方伙伴回复所有生命值,并使其+1\\血,负载+1\\光.",
+    "quote": "",
+    "elements_cost": {
+      "光": 1
+    },
+    "elements_gain": {},
+    "version_number": "1",
+    "version_name": "王权纷争",
+    "attack": -1,
+    "life": -1,
+    "duration": -1,
+    "power": -1,
+    "elements_expense": {
+      "光": 2
+    },
+    "spawns": [],
+    "output_path": "output\\王权纷争\\技能\\光\\3501102.jpg"
   },
   {
     "number": "3511101",
@@ -19669,6 +19695,52 @@
     "elements_expense": {},
     "spawns": [],
     "output_path": "output\\纪念卡\\伙伴\\无\\1010007.jpg"
+  },
+  {
+    "number": "1010008",
+    "type": "伙伴",
+    "name": "\"推演者\"yutation",
+    "category": "无",
+    "tag": "传奇-人类",
+    "description": "祈咒:宣言伙伴或道具,随机展示对方一张手牌,若类型相同,抽1张牌",
+    "quote": "胜率52%,建议:照做",
+    "elements_cost": {
+      "无": 3
+    },
+    "elements_gain": {
+      "无": 1
+    },
+    "version_number": "0",
+    "version_name": "纪念卡",
+    "attack": -1,
+    "life": 2,
+    "duration": -1,
+    "power": -1,
+    "elements_expense": {},
+    "spawns": [],
+    "output_path": "output\\纪念卡\\伙伴\\无\\1010008.jpg"
+  },
+  {
+    "number": "1010009",
+    "type": "伙伴",
+    "name": "\"破晓受害者\"",
+    "category": "无",
+    "tag": "传奇-巫师",
+    "description": "主动回合技:获得点燃5和20火负载",
+    "quote": "再给我推荐一个轮椅吧!",
+    "elements_cost": {},
+    "elements_gain": {
+      "火": 4
+    },
+    "version_number": "0",
+    "version_name": "纪念卡",
+    "attack": -1,
+    "life": 6,
+    "duration": -1,
+    "power": -1,
+    "elements_expense": {},
+    "spawns": [],
+    "output_path": "output\\纪念卡\\伙伴\\无\\1010009.jpg"
   },
   {
     "number": "2201403",
